@@ -1,0 +1,1196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Co-WIN - Vaccination Portal</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+    <!-- Top Navbar -->
+    <div class="top-navbar">
+        <div class="container-fluid px-4">
+            <div class="d-flex justify-content-between align-items-center">
+
+                <div class="ministry">
+                    <i class="bi bi-bank2"></i>
+                    <span>Ministry of Health and<br>Family Welfare</span>
+                </div>
+
+                <div class="d-flex align-items-center gap-4">
+
+                   <div class="font-buttons">
+    <button onclick="changeFontSize('increase')">A +</button>
+
+    <button onclick="changeFontSize('reset')">A</button>
+
+    <button onclick="changeFontSize('decrease')">A -</button>
+</div>
+
+                    <div class="dropdown">
+                        <button class="btn text-white dropdown-toggle"
+                                data-bs-toggle="dropdown">
+                            ENGLISH
+                        </button>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">English</a></li>
+                            <li><a class="dropdown-item" href="#">Hindi</a></li>
+                            <li><a class="dropdown-item" href="#">Malayalam</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Main Navbar -->
+    <nav class="navbar navbar-expand-lg main-navbar">
+
+        <div class="container-fluid px-4">
+
+            <a class="navbar-brand cowin-logo" href="#">
+                <span>C<span class="plus">+</span>-WIN</span>
+                <small>Winning Over Covid-19</small>
+            </a>
+
+            <button class="navbar-toggler bg-light"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainMenu">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#abha">ABHA (Health ID)</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#dashboard">DASHBOARD</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#certificate">VERIFY CERTIFICATE</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#partners">PARTNERS</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="btn register-btn" href="#search">
+                            REGISTER / SIGN IN
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero-section">
+
+    <div class="container-fluid px-lg-5">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6 hero-content">
+
+                <h1>Historic & Unparalleled Achievement !</h1>
+
+                <h2>India's Glorious Journey of</h2>
+
+                <div class="vaccination-count">
+                    <i class="bi bi-patch-check-fill"></i>
+                    <span>200 CRORE VACCINATIONS</span>
+                </div>
+
+                <p class="hero-quote">
+                    "India is set to defeat Covid-19. Every Indian is making it possible."
+                </p>
+
+                <p class="hero-author">- PM Narendra Modi</p>
+
+            </div>
+
+            <div class="col-lg-6 text-center">
+
+                <div class="india-graphic">
+                    <div class="flag">
+                        <div class="saffron"></div>
+                        <div class="white">
+                            <span>☸</span>
+                        </div>
+                        <div class="green"></div>
+                    </div>
+
+                    <div class="india-symbol">
+                        <i class="bi bi-people-fill"></i>
+                        <h2>INDIA</h2>
+                        <p>200 Crore+ Vaccinations</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= VACCINATION STATISTICS ================= -->
+
+<section class="statistics-section" id="dashboard">
+
+    <div class="container">
+
+        <div class="row align-items-center text-center">
+
+            <div class="col-md-5">
+                <h5>TOTAL VACCINATION DOSES</h5>
+            </div>
+
+            <div class="col-md-2">
+                <a href="#search" class="view-btn">VIEW MORE</a>
+            </div>
+
+            <div class="col-md-5">
+                <h5>VACCINATIONS DONE TODAY</h5>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= THREE STEPS ================= -->
+
+<section class="steps-section">
+
+    <div class="container">
+
+        <h2 class="section-title">Get Vaccinated in 3 Easy Steps</h2>
+
+        <div class="row justify-content-center g-5 mt-4">
+
+            <!-- Step 1 -->
+            <div class="col-lg-3 col-md-6">
+
+                <div class="step-card">
+
+                    <span class="step-label">Step 1</span>
+
+                    <div class="step-image">
+                        <img src="https://www.cowin.gov.in/assets/images/Step_1.svg" alt="Step 1">
+                    </div>
+
+                    <div class="step-description">
+                        Book an Appointment on Co-WIN or Walk into any Vaccination Center
+                    </div>
+
+                    <div class="step-footer">
+                        How to Book Your Appointment on Co-WIN?
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Step 2 -->
+            <div class="col-lg-3 col-md-6">
+
+                <div class="step-card">
+
+                    <span class="step-label">Step 2</span>
+
+                    <div class="step-image">
+                      <img src="https://www.cowin.gov.in/assets/images/Step_2.svg" alt="Step 2">
+                    </div>
+
+                    <div class="step-description">
+                        Get Your Vaccination Safely at the Time of Your Appointment
+                    </div>
+
+                    <div class="step-footer">
+                        Dos And Don'ts For Getting Vaccinated
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Step 3 -->
+            <div class="col-lg-3 col-md-6">
+
+                <div class="step-card">
+
+                    <span class="step-label">Step 3</span>
+
+                    <div class="step-image">
+                        <img src="https://www.cowin.gov.in/assets/images/Step_3.svg" alt="Step 3">
+                    </div>
+
+                    <div class="step-description">
+                        Download Your Vaccination Certificate from Co-WIN and Wait for Dose #2
+                    </div>
+
+                    <div class="step-footer">
+                        Download Your Vaccine Certificate
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SEARCH VACCINATION CENTER ================= -->
+
+<section class="search-section" id="search">
+
+    <div class="container">
+
+        <h2 class="section-title">Search Your Nearest Vaccination Center</h2>
+
+        <p class="text-center search-subtitle">
+            Get a preview list of the nearest centers and check availability of vaccination slots
+        </p>
+
+        <h5 class="login-text">Login to book your slot</h5>
+
+
+        <!-- Tabs -->
+        <ul class="nav nav-tabs justify-content-center search-tabs"
+            id="searchTabs">
+
+            <li class="nav-item">
+                <button class="nav-link active"
+                        data-bs-toggle="tab"
+                        data-bs-target="#district">
+                    By District
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#pin">
+                    By PIN
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#map">
+                    On the Map
+                </button>
+            </li>
+
+        </ul>
+
+
+        <!-- Tab Content -->
+        <div class="tab-content mt-4">
+
+            <!-- District Search -->
+            <div class="tab-pane fade show active" id="district">
+
+                <div class="row justify-content-center g-3">
+
+                    <div class="col-md-4">
+
+                        <select class="form-select search-input">
+                            <option>Select Your State</option>
+                            <option>Kerala</option>
+                            <option>Karnataka</option>
+                            <option>Tamil Nadu</option>
+                            <option>Maharashtra</option>
+                        </select>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <select class="form-select search-input">
+                            <option>Select District</option>
+                            <option>Kannur</option>
+                            <option>Kozhikode</option>
+                            <option>Ernakulam</option>
+                            <option>Thiruvananthapuram</option>
+                        </select>
+
+                    </div>
+
+                    <div class="col-md-2">
+                        <button class="search-btn w-100">Search</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PIN Search -->
+            <div class="tab-pane fade" id="pin">
+
+                <div class="row justify-content-center">
+
+                    <div class="col-md-6">
+                        <input type="text"
+                               class="form-control search-input"
+                               placeholder="Enter PIN Code"
+                               maxlength="6">
+                    </div>
+
+                    <div class="col-md-2">
+                        <button class="search-btn w-100">Search</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Map -->
+            <div class="tab-pane fade" id="map">
+
+                <div class="map-placeholder">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <p>Search vaccination centers on the map</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FREE COVID PRECAUTION DOSE ================= -->
+
+<section class="info-section">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+
+                <h2>Free COVID Precaution Dose</h2>
+
+                <p>
+                    Now precaution dose for eligible citizens is available
+                    at Government Vaccination Centers.
+                </p>
+
+                <p>
+                    Get vaccinated and protect yourself and your family
+                    against COVID-19.
+                </p>
+
+                <a href="#search" class="primary-btn">Know More</a>
+
+            </div>
+
+            <div class="col-lg-5 text-center">
+
+                <div class="illustration">
+                  <img src="https://www.cowin.gov.in/assets/images/free_covid_precaution_dose.svg" alt="Precaution Dose"> 
+                  
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= REPORT SIDE EFFECT ================= -->
+
+<section class="info-section light-bg">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6 order-lg-1 order-2">
+
+                <div class="illustration">
+                  <img src="https://www.cowin.gov.in/assets/images/reports-aefi.svg" alt="Report Side Effect">
+                </div>
+
+            </div>
+
+            <div class="col-lg-6 order-lg-2 order-1">
+
+                <h2>Report Side Effect</h2>
+
+                <p>
+                    If you have experienced any side effect after COVID-19
+                    vaccination, it can be reported on Co-WIN using your
+                    registered mobile number.
+                </p>
+
+                <a href="#search" class="primary-btn">Report Now</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CHILDREN VACCINATION ================= -->
+
+<section class="info-section">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+
+                <h2>Children Vaccination</h2>
+
+                <ul class="info-list">
+
+                    <li>
+                        Covovax vaccine is available for eligible children
+                        at private vaccination centers.
+                    </li>
+
+                    <li>
+                        Children in eligible age groups can receive
+                        vaccination as per government guidelines.
+                    </li>
+
+                </ul>
+
+                <a href="#search" class="primary-btn">Know More</a>
+
+            </div>
+
+            <div class="col-lg-5 text-center">
+
+                <div class="illustration">
+                   <img src="https://www.cowin.gov.in/assets/images/Children_Vaccination.svg" alt="Children Vaccination">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= VACCINATION DATE CORRECTION ================= -->
+
+<section class="info-section light-bg" id="certificate">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <div class="illustration">
+                 <img src="https://www.cowin.gov.in/assets/images/Date_Correction.svg" alt="Vaccination Date Correction">
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <h2>Vaccination Date Correction</h2>
+
+                <p>
+                    If the date printed on your vaccination certificate
+                    differs from the actual date of vaccine administration,
+                    you may raise a request for correction by submitting
+                    valid proof.
+                </p>
+
+                <a href="#search" class="primary-btn">Update Date</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PRECAUTION DOSE ================= -->
+
+<section class="info-section">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+
+                <h2>Precaution Dose</h2>
+
+                <ul class="info-list">
+
+                    <li>
+                        Eligible fully vaccinated citizens can receive
+                        a precaution dose at vaccination centers.
+                    </li>
+
+                    <li>
+                        Healthcare workers, frontline workers and
+                        eligible senior citizens can receive vaccination
+                        as per applicable guidelines.
+                    </li>
+
+                    <li>
+                        For international travel, vaccination requirements
+                        may depend on the destination country.
+                    </li>
+
+                </ul>
+
+                <a href="#search" class="primary-btn">Book Your Slot</a>
+
+            </div>
+
+            <div class="col-lg-5 text-center">
+
+                <div class="illustration">
+                    <img src="https://www.cowin.gov.in/assets/images/Precaution_dose.svg" alt="Precaution Dose">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SHARE VACCINATION STATUS ================= -->
+
+<section class="info-section light-bg">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <div class="illustration">
+                    <img src="https://www.cowin.gov.in/assets/images/share_illustration.svg" alt="Share Vaccination Status">
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <h2>Share Your Vaccination Status</h2>
+
+                <p>
+                    Be a Fighter! If you are fully or partially vaccinated,
+                    you can share your vaccination status in your social
+                    circle. Let's encourage our friends and followers
+                    in joining India's battle against COVID-19.
+                </p>
+
+                <a href="#search" class="primary-btn">Share Your Status</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABHA SECTION ================= -->
+
+<section class="abha-section" id="abha">
+
+    <div class="container">
+
+        <h2 class="section-title">ABHA (Health ID) and its Benefits</h2>
+
+        <p class="text-center abha-description">
+            ABHA (earlier known as Health ID) is an acronym for
+            Ayushman Bharat Health Account. Using ABHA (Health ID)
+            is the first step towards creating safer and efficient
+            digital health records for you and your family.
+            It enables your interaction with participating healthcare
+            providers and allows you to receive your digital lab reports,
+            prescriptions and diagnosis seamlessly.
+        </p>
+
+
+        <div class="row justify-content-center g-4 mt-4">
+
+            <div class="col-lg-5">
+
+                <div class="video-card">
+
+                    <div class="video-placeholder">
+                        <i class="bi bi-person-vcard"></i>
+                        <h4>ABHA</h4>
+                        <button class="play-btn" aria-label="Play ABHA video">
+                            <i class="bi bi-play-fill"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-5">
+
+                <div class="video-card">
+
+                    <div class="video-placeholder">
+                        <i class="bi bi-heart-pulse"></i>
+                        <h4>Benefits of ABHA</h4>
+                        <button class="play-btn" aria-label="Play ABHA benefits video">
+                            <i class="bi bi-play-fill"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="text-center mt-4">
+            <a href="#footer" class="primary-btn abha-btn">
+                Click Here to Know More
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= RAISE AN ISSUE ================= -->
+
+<section class="raise-issue-section" id="faq">
+
+    <div class="container-fluid px-lg-5">
+
+        <h2 class="text-center text-white mb-3">Raise An Issue</h2>
+
+        <p class="text-center text-white mb-4">
+            Raise an issue or get solutions to your Co-WIN account
+            and vaccination certificate related issues instantly.
+        </p>
+
+
+        <!-- Carousel arrows -->
+        <div class="issue-controls">
+
+            <button type="button"
+                    data-bs-target="#issueCarousel"
+                    data-bs-slide="prev"
+                    aria-label="Previous issues">
+
+                <i class="bi bi-chevron-left"></i>
+
+            </button>
+
+            <button type="button"
+                    data-bs-target="#issueCarousel"
+                    data-bs-slide="next"
+                    aria-label="Next issues">
+
+                <i class="bi bi-chevron-right"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- Bootstrap Carousel -->
+        <div id="issueCarousel"
+             class="carousel slide"
+             data-bs-interval="false">
+
+            <div class="carousel-inner">
+
+
+                <!-- SLIDE 1 -->
+
+                <div class="carousel-item active">
+
+                    <div class="row g-4">
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="issue-card">
+                                <h5>Certificate Corrections</h5>
+                                <p>
+                                    If your vaccination certificate is showing
+                                    incorrect name, gender, birth year or ID
+                                    details, you can raise an issue using
+                                    Certificate Correction.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="issue-card">
+                                <h5>Merge Certificates</h5>
+                                <p>
+                                    In case you have multiple certificates
+                                    of Dose 1 generated from different
+                                    accounts, you can merge them into the
+                                    final vaccination certificate.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="issue-card">
+                                <h5>Add Passport</h5>
+                                <p>
+                                    You can link your passport to your
+                                    vaccination certificate and submit
+                                    a request for an international
+                                    travel certificate.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="issue-card">
+                                <h5>Report Unknown Member</h5>
+                                <p>
+                                    If there are any unknown members
+                                    associated with your account, you can
+                                    remove them by reporting unknown members.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SLIDE 2 -->
+
+                <div class="carousel-item">
+
+                    <div class="row g-4">
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="issue-card">
+                                <h5>Transfer Member To New Number</h5>
+                                <p>
+                                    You can transfer members associated
+                                    with your existing account to the
+                                    new mobile number.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="issue-card">
+                                <h5>Certificate Corrections</h5>
+                                <p>
+                                    Correct eligible details in your
+                                    vaccination certificate by submitting
+                                    a correction request.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="issue-card">
+                                <h5>Merge Certificates</h5>
+                                <p>
+                                    Merge eligible vaccination certificates
+                                    into one final certificate.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="issue-card">
+                                <h5>Add Passport</h5>
+                                <p>
+                                    Add passport details to your
+                                    vaccination certificate for
+                                    international travel.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- FAQ SECTION -->
+<section class="faq-section py-5">
+    <div class="container">
+
+        <h2 class="text-center faq-heading mb-4">
+            Frequently Asked Questions
+        </h2>
+
+        <div class="row align-items-center">
+
+            <!-- Left Illustration -->
+            <div class="col-lg-3 text-center mb-4">
+                <button class="download-btn mb-4">
+                    <i class="bi bi-download"></i> Download
+                </button>
+
+                <img src="https://www.cowin.gov.in/assets/images/faq_Section.svg"
+                     class="img-fluid faq-image"
+                     alt="FAQ Illustration">
+            </div>
+
+            <!-- Right FAQ -->
+            <div class="col-lg-9">
+
+                <div class="faq-tabs">
+    <button class="active" onclick="showFAQ('all', this)">All</button>
+    <button onclick="showFAQ('registration', this)">Registration</button>
+    <button onclick="showFAQ('schedule', this)">Vaccination Schedules</button>
+    <button onclick="showFAQ('appointment', this)">Scheduling Appointment - General</button>
+    <button onclick="showFAQ('vaccination', this)">Vaccination</button>
+</div>
+                <!-- Questions -->
+                <div class="accordion faq-accordion mt-4" id="faqAccordion">
+
+                    <div class="accordion-item" data-category="registration">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faq1">
+                                1. Where can I register for COVID-19 vaccination?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse"
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                You can register through the Co-WIN portal
+                                using your mobile number.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-category="registration">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faq2">
+                                2. Is there a mobile app that needs to be installed to register for vaccination?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse"
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                No. You can register directly through the
+                                official Co-WIN website.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-category="registration">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faq3">
+                                3. Which age groups can register for vaccination on the Co-WIN portal?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse"
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Eligibility depends on the applicable
+                                vaccination guidelines.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-category="registration">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faq4">
+                                4. Is online registration mandatory for COVID-19 vaccination?
+                            </button>
+                        </h2>
+                        <div id="faq4" class="accordion-collapse collapse"
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Registration and walk-in options depend on
+                                the vaccination centre's applicable rules.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-category="registration">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faq5">
+                                5. How many people can be registered through one mobile number?
+                            </button>
+                        </h2>
+                        <div id="faq5" class="accordion-collapse collapse"
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Refer to the official Co-WIN guidelines
+                                for the current registration limit.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-category="appointment">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#faq6">
+                                6. How can beneficiaries without smartphones manage online registration?
+                            </button>
+                        </h2>
+                        <div id="faq6" class="accordion-collapse collapse"
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                They can seek assistance from someone
+                                with internet access or an authorized
+                                registration facility.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer-section" id="footer">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6">
+
+                <h5>VACCINATION SERVICES</h5>
+
+                <ul>
+                    <li><a href="#search">Register Members</a></li>
+                    <li><a href="#search">Search Vaccination Centers</a></li>
+                    <li><a href="#certificate">Download Certificate</a></li>
+                    <li><a href="#search">Book Your Slot</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="col-lg-3 col-md-6">
+
+                <h5>PLATFORMS</h5>
+
+                <ul>
+                    <li><a href="#dashboard">Co-WIN Dashboard</a></li>
+                    <li><a href="#abha">ABHA</a></li>
+                    <li><a href="#partners">Partners</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="col-lg-3 col-md-6" id="partners">
+
+                <h5>RESOURCES</h5>
+
+                <ul>
+                    <li><a href="#faq">How to Get Vaccinated</a></li>
+                    <li><a href="#faq">Dos and Don'ts</a></li>
+                    <li><a href="#faq">Frequently Asked Questions</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="col-lg-3 col-md-6">
+
+                <h5>CONTACT</h5>
+
+                <ul>
+                    <li><a href="#">Support for COVID-19</a></li>
+                    <li><a href="#">Helpline Information</a></li>
+                    <li><a href="#">Ministry of Health</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="text-center copyright">
+            © 2026 Co-WIN Portal | Ministry of Health and Family Welfare
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- Support Button -->
+
+<a href="#footer" class="support-button">
+    <i class="bi bi-telephone-fill"></i>
+    <span>Support For<br>COVID-19</span>
+</a>
+
+
+<!-- Scroll to Top -->
+
+<a href="#" class="scroll-top">
+    <i class="bi bi-chevron-up"></i>
+</a>
+
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+  let fontSize = 16;
+
+  function changeFontSize(action) {
+    if (action === "increase") {
+      fontSize += 2;
+    } 
+    else if (action === "decrease") {
+      fontSize -= 2;
+    } 
+    else {
+      fontSize = 16;
+    }
+
+    fontSize = Math.max(12, Math.min(fontSize, 24));
+
+    document.body.style.fontSize = fontSize + "px";
+  }
+
+
+function showFAQ(category, clickedButton) {
+
+    // Remove active class from all buttons
+    document.querySelectorAll(".faq-tabs button").forEach(button => {
+        button.classList.remove("active");
+    });
+
+    // Add active class to clicked button
+    clickedButton.classList.add("active");
+
+    // Filter FAQ questions
+    document.querySelectorAll(".faq-accordion .accordion-item").forEach(item => {
+
+        let itemCategory = item.getAttribute("data-category");
+
+        if (category === "all" || itemCategory === category) {
+            item.style.display = "";
+        } else {
+            item.style.display = "none";
+        }
+
+    });
+}
+
+
+</script>
+
+</body>
+</html>

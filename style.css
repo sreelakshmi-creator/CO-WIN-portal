@@ -1,0 +1,943 @@
+
+/* ================= GENERAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #343b4a;
+    overflow-x: hidden;
+}
+
+:root {
+    --primary: #007f7b;
+    --dark: #00615f;
+    --light: #edffff;
+    --accent: #08b5b0;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ================= TOP NAVBAR ================= */
+
+.top-navbar {
+    background: #005d5b;
+    color: white;
+    padding: 10px 0;
+}
+
+.ministry {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.ministry i {
+    font-size: 30px;
+}
+
+.font-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.font-buttons button {
+    width: 50px;
+    height: 36px;
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 9px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+    padding: 0;
+    box-shadow: none;
+    font-family: Arial, sans-serif;
+}
+
+.font-buttons button:hover {
+    background-color: white;
+    color: #006666;
+}
+
+/* ================= MAIN NAVBAR ================= */
+
+.main-navbar {
+    background: #00827e;
+    padding: 10px 0;
+}
+
+.cowin-logo {
+    color: white !important;
+    display: flex;
+    flex-direction: column;
+}
+
+.cowin-logo > span {
+    font-size: 37px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.cowin-logo small {
+    font-size: 13px;
+}
+
+.plus {
+    color: #ffc928;
+}
+
+.main-navbar .nav-link {
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.main-navbar .nav-link:hover {
+    color: #ffce29;
+}
+
+.register-btn {
+    border: 2px solid white;
+    border-radius: 40px;
+    color: white;
+    font-weight: 700;
+    padding: 13px 30px;
+    white-space: nowrap;
+}
+
+.register-btn:hover {
+    background: white;
+    color: var(--primary);
+}
+
+
+/* ================= HERO SECTION ================= */
+
+.hero-section {
+    padding: 65px 0;
+    min-height: 570px;
+    background:
+        radial-gradient(circle at 15% 30%, #fff0e5 0, transparent 30%),
+        linear-gradient(110deg, #fff 50%, #fffdf5 100%);
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    font-weight: 800;
+    color: #111;
+    line-height: 1.5;
+}
+
+.hero-content h2 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #111;
+    margin-top: 8px;
+}
+
+.vaccination-count {
+    border: 2px solid #f45124;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin-top: 35px;
+    color: #ef4e24;
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.vaccination-count i {
+    color: var(--primary);
+}
+
+.hero-quote {
+    margin-top: 45px;
+    font-size: 23px;
+    font-weight: 600;
+    color: #111;
+}
+
+.hero-author {
+    font-size: 22px;
+    color: #111;
+}
+
+
+/* Decorative Indian flag */
+
+.india-graphic {
+    position: relative;
+    width: 85%;
+    max-width: 500px;
+    height: 430px;
+    margin: auto;
+    background: radial-gradient(circle, #fff9df, transparent 70%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.flag {
+    width: 85%;
+    transform: rotate(-5deg);
+    box-shadow: 0 8px 15px #0002;
+}
+
+.flag > div {
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.saffron {
+    background: #ff9933;
+}
+
+.white {
+    background: white;
+}
+
+.white span {
+    font-size: 50px;
+    color: #000080;
+    line-height: 1;
+}
+
+.green {
+    background: #138808;
+}
+
+.india-symbol {
+    position: absolute;
+    bottom: 30px;
+    background: #ffffffed;
+    border-radius: 20px;
+    padding: 15px 30px;
+    text-align: center;
+    color: var(--primary);
+    box-shadow: 0 5px 20px #0002;
+}
+
+.india-symbol i {
+    font-size: 55px;
+}
+
+.india-symbol h2 {
+    font-size: 25px;
+    font-weight: 800;
+    margin: 0;
+}
+
+
+/* ================= STATISTICS ================= */
+
+.statistics-section {
+    padding: 35px 0;
+    background: linear-gradient(110deg, #007e7a 50%, #09bdbb 50%);
+    color: white;
+}
+
+.statistics-section h5 {
+    font-weight: 700;
+    font-size: 18px;
+    margin: 0;
+}
+
+.view-btn {
+    display: inline-block;
+    background: #ffc400;
+    color: #222;
+    border-radius: 30px;
+    padding: 13px 35px;
+    font-weight: 700;
+    border: 2px solid white;
+}
+
+.view-btn:hover {
+    background: white;
+    color: var(--primary);
+}
+
+
+/* ================= SECTION TITLES ================= */
+
+.section-title {
+    color: var(--primary);
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+
+/* ================= THREE STEPS ================= */
+
+.steps-section {
+    padding: 55px 0 75px;
+    background: #edffff;
+}
+
+.step-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px #0002;
+    position: relative;
+    text-align: center;
+    height: 100%;
+    overflow: visible;
+}
+
+.step-label {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    color: var(--primary);
+    border: 1px solid var(--primary);
+    border-radius: 12px;
+    padding: 9px 25px;
+    font-size: 18px;
+    font-weight: 700;
+    z-index: 2;
+}
+
+.step-image {
+    height: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #10aaa5;
+}
+
+.step-image i {
+    font-size: 90px;
+}
+
+.step-description {
+    background: var(--primary);
+    color: white;
+    min-height: 195px;
+    padding: 40px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.step-footer {
+    padding: 15px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* ================= SEARCH SECTION ================= */
+
+.search-section {
+    padding: 60px 0 100px;
+    background: white;
+}
+
+.search-subtitle {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.login-text {
+    color: var(--accent);
+    text-align: center;
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.search-tabs {
+    border-bottom: 2px solid #ddd;
+}
+
+.search-tabs .nav-link {
+    border: none;
+    color: #777;
+    font-size: 25px;
+    font-weight: 700;
+    padding: 10px 35px;
+}
+
+.search-tabs .nav-link.active {
+    color: var(--accent);
+    border-bottom: 5px solid var(--accent);
+    background: transparent;
+}
+
+.search-input {
+    border-radius: 40px;
+    padding: 15px 20px;
+    font-size: 18px;
+    min-height: 60px;
+}
+
+.search-btn,
+.primary-btn {
+    display: inline-block;
+    border: none;
+    border-radius: 40px;
+    background: var(--primary);
+    color: white;
+    padding: 15px 35px;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.search-btn:hover,
+.primary-btn:hover {
+    background: #005c59;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.map-placeholder {
+    background: #e7f7f6;
+    min-height: 180px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+}
+
+.map-placeholder i {
+    font-size: 45px;
+}
+
+
+/* ================= INFORMATION SECTIONS ================= */
+
+.info-section {
+    padding: 65px 0;
+    background: white;
+}
+
+.light-bg {
+    background: #edffff;
+}
+
+.info-section h2 {
+    color: var(--primary);
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.info-section p,
+.info-list {
+    color: #394354;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.info-list {
+    padding-left: 25px;
+}
+
+.info-list li {
+    padding-left: 5px;
+    margin-bottom: 15px;
+}
+
+.info-list li::marker {
+    color: #14bcb7;
+}
+
+.info-section .primary-btn {
+    margin-top: 15px;
+    min-width: 220px;
+}
+
+
+/* Illustrations */
+
+.illustration {
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background: radial-gradient(ellipse, #dff4f0, transparent 70%);
+    color: #13aaa4;
+}
+
+.illustration i {
+    font-size: 110px;
+}
+
+.illustration i:last-child {
+    color: #007e7a;
+}
+
+
+/* ================= ABHA ================= */
+
+.abha-section {
+    padding: 60px 0;
+    background: white;
+}
+
+.abha-description {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.video-card {
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #0002;
+}
+
+.video-placeholder {
+    min-height: 270px;
+    background: linear-gradient(135deg, #f2f8ff, #e6f7f5);
+    border: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #007f7b;
+    position: relative;
+}
+
+.video-placeholder > i {
+    font-size: 80px;
+}
+
+.video-placeholder h4 {
+    font-weight: 700;
+}
+
+.play-btn {
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    color: white;
+    background: #222;
+    font-size: 25px;
+}
+
+.abha-btn {
+    min-width: 340px;
+}
+
+
+/* ================= RAISE AN ISSUE ================= */
+
+.raise-issue-section {
+    background: var(--primary);
+    padding: 55px 0 60px;
+}
+
+.raise-issue-section h2 {
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.raise-issue-section > .container-fluid > p {
+    font-size: 17px;
+}
+
+.issue-controls {
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+    margin-bottom: 25px;
+    padding-right: 15px;
+}
+
+.issue-controls button {
+    width: 40px;
+    height: 40px;
+    border: 1px solid white;
+    border-radius: 5px;
+    background: transparent;
+    color: white;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+.issue-controls button:hover {
+    background: white;
+    color: var(--primary);
+}
+
+.issue-card {
+    background: white;
+    border-radius: 12px;
+    padding: 28px 20px;
+    text-align: center;
+    height: 100%;
+    min-height: 265px;
+}
+
+.issue-card h5 {
+    color: #007875;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.issue-card p {
+    color: #111;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+#issueCarousel .carousel-item {
+    transition: transform 0.6s ease-in-out;
+}
+
+
+
+
+/* FAQ SECTION */
+.faq-section {
+    background: #ffffff;
+    padding: 60px 0;
+}
+
+.faq-heading {
+    color: #087d78;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.faq-image {
+    max-width: 350px;
+}
+
+.download-btn {
+    background: white;
+    color: #087d78;
+    border: 2px solid #087d78;
+    border-radius: 30px;
+    padding: 12px 55px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* FAQ TABS */
+.faq-tabs {
+    display: flex;
+    overflow-x: auto;
+    background: #e7fbf9;
+    border-bottom: 3px solid #d5dddd;
+    white-space: nowrap;
+}
+
+.faq-tabs button {
+    border: none;
+    background: transparent;
+    color: #087d78;
+    padding: 15px 22px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.faq-tabs button.active {
+    border-bottom: 4px solid #078b84;
+}
+
+/* ACCORDION */
+.faq-accordion {
+    background: #f5f5f5;
+    max-height: 360px;
+    overflow-y: auto;
+}
+
+.faq-accordion .accordion-item {
+    border: none;
+    background: #f5f5f5;
+}
+
+.faq-accordion .accordion-button {
+    background: #f5f5f5;
+    color: #111;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 22px 30px;
+    box-shadow: none;
+}
+
+.faq-accordion .accordion-button:not(.collapsed) {
+    color: #087d78;
+}
+
+.faq-accordion .accordion-body {
+    background: white;
+    color: #444;
+    padding: 20px 30px;
+}
+.faq-tabs button {
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+.faq-tabs button.active {
+    color: #008577;
+    border-bottom: 4px solid #008577;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .faq-heading {
+        font-size: 27px;
+    }
+
+    .faq-tabs button {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .faq-image {
+        max-width: 250px;
+    }
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer-section {
+    background: #004d4b;
+    padding: 55px 0 25px;
+    color: white;
+}
+
+.footer-section h5 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.footer-section ul {
+    padding: 0;
+    list-style: none;
+}
+
+.footer-section li {
+    margin-bottom: 13px;
+}
+
+.footer-section a {
+    color: #d7e9e8;
+    font-size: 15px;
+}
+
+.footer-section a:hover {
+    color: #ffc928;
+}
+
+.footer-section hr {
+    border-color: #ffffff80;
+    margin-top: 35px;
+}
+
+.copyright {
+    font-size: 14px;
+    color: #d7e9e8;
+}
+
+
+/* ================= SUPPORT BUTTON ================= */
+
+.support-button {
+    position: fixed;
+    right: 0;
+    top: 25%;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: var(--primary);
+    color: white;
+    padding: 15px 22px;
+    border-radius: 40px 0 0 40px;
+    font-weight: 700;
+    box-shadow: 0 4px 10px #0002;
+}
+
+.support-button i {
+    font-size: 23px;
+}
+
+.support-button:hover {
+    color: white;
+    background: #005e5b;
+}
+
+
+/* ================= SCROLL TOP ================= */
+
+.scroll-top {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    z-index: 999;
+    background: #005a57;
+    color: white;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    font-size: 25px;
+}
+
+.scroll-top:hover {
+    background: #00a6a0;
+    color: white;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+
+    .main-navbar .navbar-nav {
+        align-items: flex-start !important;
+        padding-top: 20px;
+        gap: 10px !important;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content h2 {
+        font-size: 30px;
+    }
+
+    .vaccination-count {
+        font-size: 25px;
+    }
+
+    .statistics-section .row {
+        gap: 20px;
+    }
+
+    .info-section h2 {
+        font-size: 30px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .top-navbar .d-flex {
+        gap: 10px;
+    }
+
+    .font-controls {
+        display: none;
+    }
+
+    .ministry {
+        font-size: 11px;
+    }
+
+    .cowin-logo > span {
+        font-size: 30px;
+    }
+
+    .hero-section {
+        padding: 45px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .hero-content h2 {
+        font-size: 25px;
+    }
+
+    .vaccination-count {
+        font-size: 19px;
+        padding: 10px;
+    }
+
+    .hero-quote {
+        font-size: 18px;
+    }
+
+    .hero-author {
+        font-size: 17px;
+    }
+
+    .india-graphic {
+        height: 300px;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+
+    .steps-section,
+    .search-section,
+    .info-section,
+    .abha-section {
+        padding: 45px 0;
+    }
+
+    .search-tabs .nav-link {
+        font-size: 17px;
+        padding: 10px 12px;
+    }
+
+    .issue-card {
+        min-height: 220px;
+    }
+
+    .raise-issue-section h2 {
+        font-size: 29px;
+    }
+
+    .support-button {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+
+    .abha-btn {
+        min-width: auto;
+        width: 100%;
+    }
+
+}
+
